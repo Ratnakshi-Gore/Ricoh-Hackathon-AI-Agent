@@ -1,0 +1,29 @@
+# LLM API
+groq
+google-generativeai
+
+# Embeddings (local, no API key)
+sentence-transformers
+
+# Vector DB
+chromadb
+
+# BM25 keyword search
+rank_bm25
+
+# Document parsing
+pymupdf
+python-docx
+
+# Chunking & orchestration
+langchain
+langchain-text-splitters
+langgraph
+langchain-core
+
+# UI
+streamlit
+
+# Utilities
+numpy
+python-dotenv

@@ -1,0 +1,43 @@
+# ---- Ricoh Hackathon — excluded from version control ----
+
+# Documents & static assets
+docs/
+static/
+proto doc/
+
+# Generated index files (rebuilt on demand)
+chroma_db/
+bm25_index.pkl
+
+# Architecture & internal docs
+architecture.html
+ricoh_hackathon_tech_stack.md
+
+# Logs
+app.log
+logs/
+*.log
+
+# Python
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# Streamlit cache
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+Thumbs.db
